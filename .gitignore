@@ -1,0 +1,16 @@
+# Credentials
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+
+# Data and Logs
+data/*.csv
+output/*.csv
+*.log
+
+# OS
+.DS_Store
